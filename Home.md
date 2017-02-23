@@ -1,6 +1,6 @@
 ASE-LabAssignment5:
 
-A Signup screen is created which contains Name, email id and password to signup and user add the picture to the signup screen on clicking Take Picture button and can add the address using Locate Me button using the Google Maps API.
+A Signup screen is created which contains Name, email id and password to signup and user can add the picture to the signup screen on clicking Take Picture button and can add the address using Locate Me button using the Google Maps API.
 
 
 ![Sign up Page](https://github.com/SruthiGelivi/ASE-Assignment5/blob/master/Documentation/Pic1.png)
